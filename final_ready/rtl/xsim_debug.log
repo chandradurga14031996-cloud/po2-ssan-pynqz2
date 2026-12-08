@@ -1,0 +1,34 @@
+#-----------------------------------------------------------
+# xsim v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Thu Dec  3 14:27:44 2026
+# Process ID: 19160
+# Current directory: D:/phd/coursework/deeplear/dlpythonantigravity/final_ready/rtl
+# Command line: xsim.exe -log xsim_debug.log -mode tcl -source {xsim.dir/ssan_sim/xsim_script.tcl}
+# Log file: D:/phd/coursework/deeplear/dlpythonantigravity/final_ready/rtl/xsim_debug.log
+# Journal file: D:/phd/coursework/deeplear/dlpythonantigravity/final_ready/rtl\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/ssan_sim/xsim_script.tcl
+# xsim {ssan_sim} -testplusarg dummy -autoloadwcfg -runall
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+run -all
+t=55000 state=0 t_out=0 cyc=0
+t=65000 state=1 t_out=0 cyc=0
+t=1935000 state=2 t_out=0 cyc=0
+t=16335000 state=3 t_out=0 cyc=1440
+t=17775000 state=4 t_out=0 cyc=1584
+t=161775000 state=5 t_out=0 cyc=15984
+t=176175000 state=6 t_out=0 cyc=17424
+t=219375000 state=7 t_out=0 cyc=21744
+t=230175000 state=8 t_out=0 cyc=22824
+t=250425000 state=5 t_out=0 cyc=24849
+t=264825000 state=6 t_out=0 cyc=26289
+t=308025000 state=7 t_out=0 cyc=30609
+t=318825000 state=8 t_out=0 cyc=31689
+t=339075000 state=9 t_out=0 cyc=33714
+t=646285000 state=10 t_out=0 cyc=64435
+t=649325000 state=14 t_out=2 cyc=64739
+t=649335000 state=0 t_out=2 cyc=64739
+t=649345000 state=1 t_out=0 cyc=64739

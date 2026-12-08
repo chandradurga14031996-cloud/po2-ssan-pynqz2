@@ -1,0 +1,47 @@
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# LaTeX build intermediates (main.tex, references.bib, and main.pdf remain tracked)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Duplicate / intermediate manuscript drafts (canonical: main.tex, main.pdf, main.docx, main_word.pdf)
+paper/main_clean.docx
+paper/Po2_SSAN_academic_edited.docx
+paper/Po2_SSAN_IEEE_Editable (1).pptx
+
+# Vivado & xsim build caches / large regenerable intermediates (RTL, TCL, reports, .hex, .bit, .hwh remain tracked)
+rtl/vivado_proj/
+rtl/xsim.dir/
+rtl/.Xil/
+rtl/*.wdb
+rtl/*.pb
+rtl/*.jou
+rtl/*.backup.*
+rtl/vivado*.log
+rtl/xelab.log
+rtl/xvlog.log
+rtl/xsim.log
+rtl/webtalk*.log
+rtl/standalone_routed.dcp
+rtl/ssan_funcsim.v
+rtl/ssan_switching_activity.saif
+
+# Git bundle outputs
+*.bundle
+
+# OS / Office temp lock files
+~$*
+.DS_Store
+Thumbs.db

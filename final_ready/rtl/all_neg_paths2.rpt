@@ -1,0 +1,324 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Thu Dec  3 16:40:09 2026
+| Host         : DESKTOP-GJ9O7CJ running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 200 -slack_lesser_than 0.0 -path_type summary -file ./all_neg_paths2.rpt
+| Design       : ssan_pynqz2_bd_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+-------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/s2_logits_reg[1][10]/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/final_class_id_reg[0]/D
+                                                              -0.513        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/s2_logits_reg[1][10]/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/final_class_id_reg[1]/D
+                                                              -0.464        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[39][0]/D
+                                                              -0.259        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[43][0]/D
+                                                              -0.254        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[35][0]/D
+                                                              -0.232        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[8][0]/D
+                                                              -0.219        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[7][0]/D
+                                                              -0.215        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[33][0]/D
+                                                              -0.198        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[44][0]/D
+                                                              -0.195        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[411][0]/D
+                                                              -0.190        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[53][0]/D
+                                                              -0.178        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[10][0]/D
+                                                              -0.177        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[56][0]/D
+                                                              -0.173        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[14][0]/D
+                                                              -0.172        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[26][0]/D
+                                                              -0.135        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[18][0]/D
+                                                              -0.131        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[60][0]/D
+                                                              -0.129        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[25][0]/D
+                                                              -0.125        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[57][0]/D
+                                                              -0.125        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[23][0]/D
+                                                              -0.124        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[30][0]/D
+                                                              -0.122        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[27][0]/D
+                                                              -0.118        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[15][0]/D
+                                                              -0.117        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[42][0]/D
+                                                              -0.117        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[50][0]/D
+                                                              -0.117        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[38][0]/D
+                                                              -0.116        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[48][0]/D
+                                                              -0.115        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[21][0]/D
+                                                              -0.109        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[4][0]/D
+                                                              -0.108        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[29][0]/D
+                                                              -0.106        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[9][0]/D
+                                                              -0.106        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[22][0]/D
+                                                              -0.104        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[28][0]/D
+                                                              -0.104        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[267][0]/D
+                                                              -0.104        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[52][0]/D
+                                                              -0.099        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[268][0]/D
+                                                              -0.099        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[58][0]/D
+                                                              -0.097        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[414][0]/D
+                                                              -0.096        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[36][0]/D
+                                                              -0.095        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[455][0]/D
+                                                              -0.091        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[46][0]/D
+                                                              -0.088        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[17][0]/D
+                                                              -0.088        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[82][0]/D
+                                                              -0.083        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[20][0]/D
+                                                              -0.081        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[2][0]/D
+                                                              -0.080        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[421][0]/D
+                                                              -0.078        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[106][0]/D
+                                                              -0.076        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[70][0]/D
+                                                              -0.075        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[103][0]/D
+                                                              -0.074        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[89][0]/D
+                                                              -0.071        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[63][0]/D
+                                                              -0.070        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[71][0]/D
+                                                              -0.070        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[471][0]/D
+                                                              -0.067        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[419][0]/D
+                                                              -0.064        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[74][0]/D
+                                                              -0.063        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[473][0]/D
+                                                              -0.062        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[72][0]/D
+                                                              -0.059        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[472][0]/D
+                                                              -0.054        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[90][0]/D
+                                                              -0.052        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[45][0]/D
+                                                              -0.051        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[601][0]/D
+                                                              -0.050        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[102][0]/D
+                                                              -0.050        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[707][0]/D
+                                                              -0.048        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[13][0]/D
+                                                              -0.045        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[0][0]/D
+                                                              -0.044        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[113][0]/D
+                                                              -0.044        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[5][0]/D
+                                                              -0.042        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[127][0]/D
+                                                              -0.041        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[422][0]/D
+                                                              -0.041        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[6][0]/D
+                                                              -0.041        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[78][0]/D
+                                                              -0.041        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[1][0]/D
+                                                              -0.040        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[3][0]/D
+                                                              -0.040        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[93][0]/D
+                                                              -0.039        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[11][0]/D
+                                                              -0.039        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[12][0]/D
+                                                              -0.039        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[94][0]/D
+                                                              -0.039        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[73][0]/D
+                                                              -0.037        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[387][0]/D
+                                                              -0.036        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[592][0]/D
+                                                              -0.036        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[59][0]/D
+                                                              -0.035        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[480][0]/D
+                                                              -0.035        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[91][0]/D
+                                                              -0.035        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[55][0]/D
+                                                              -0.034        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[423][0]/D
+                                                              -0.034        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[75][0]/D
+                                                              -0.033        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[597][0]/D
+                                                              -0.030        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[41][0]/D
+                                                              -0.025        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[612][0]/D
+                                                              -0.023        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[65][0]/D
+                                                              -0.023        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[64][0]/D
+                                                              -0.022        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[16][0]/D
+                                                              -0.021        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[114][0]/D
+                                                              -0.019        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[527][0]/D
+                                                              -0.017        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[62][0]/D
+                                                              -0.016        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[92][0]/D
+                                                              -0.016        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[40][0]/D
+                                                              -0.015        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[37][0]/D
+                                                              -0.014        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[61][0]/D
+                                                              -0.014        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[162][0]/D
+                                                              -0.006        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mq_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sq_reg[99][0]/D
+                                                              -0.006        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/mk_ram_reg/CLKARDCLK
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/sk_reg[100][0]/D
+                                                              -0.006        
+
+
+

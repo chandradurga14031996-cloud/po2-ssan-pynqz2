@@ -1,0 +1,14 @@
+# Core training, integer verification, ablations, and figure generation
+numpy>=1.24.0
+torch>=2.0.0
+scikit-learn>=1.3.0
+wfdb>=4.1.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Editable Word (.docx) manuscript regeneration (run from paper/)
+python-docx>=1.1.0
+lxml>=4.9.0
+latex2mathml>=3.77.0
+
+# Note: On the physical PYNQ-Z2 board, `pynq` is pre-installed in the PYNQ Linux image.

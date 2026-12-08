@@ -1,0 +1,78 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Thu Dec  3 16:08:01 2026
+| Host         : DESKTOP-GJ9O7CJ running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 20 -nworst 1 -path_type summary -file ./top20_paths.rpt
+| Design       : ssan_pynqz2_bd_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.11 2014-09-11
+--------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][16]/D
+                                                              -4.536        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][20]/D
+                                                              -4.530        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][17]/D
+                                                              -4.521        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][10]/D
+                                                              -4.518        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][21]/D
+                                                              -4.512        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][11]/D
+                                                              -4.498        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][4]/D
+                                                              -4.493        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][5]/D
+                                                              -4.477        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][16]/D
+                                                              -4.448        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][17]/D
+                                                              -4.435        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][19]/D
+                                                              -4.433        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][23]/D
+                                                              -4.404        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][22]/D
+                                                              -4.387        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[2][20]/D
+                                                              -4.383        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][3]/D
+                                                              -4.382        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[10][6]/D
+                                                              -4.348        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[10][4]/D
+                                                              -4.344        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[23][12]/D
+                                                              -4.329        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[23][13]/D
+                                                              -4.316        
+ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/eo_idx_reg/C
+                               ssan_pynqz2_bd_i/ssan_accelerator_top_0/inst/c2_pool_buf_reg[18][8]/D
+                                                              -4.316        
+
+
+
